@@ -1,0 +1,170 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Snehith>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::5ded:a5f6:d035:344f%4
+   IPv4 Address. . . . . . . . . . . : 172.19.46.199
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+C:\Users\Snehith>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : LAPTOP-9SLAI444
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek Gaming GbE Family Controller
+   Physical Address. . . . . . . . . : 24-FB-E3-BD-64-4F
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::5ded:a5f6:d035:344f%4(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.46.199(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 22 December 2026 09:39:13
+   Lease Expires . . . . . . . . . . : 22 December 2026 10:54:12
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 119864291
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2F-6A-AB-63-24-FB-E3-BD-64-4F
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Wireless LAN adapter Wi-Fi 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #2
+   Physical Address. . . . . . . . . : 3E-8D-3D-40-D3-CE
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC #4
+   Physical Address. . . . . . . . . : 3A-8D-3D-40-D3-CE
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek 8852BE-VT Wireless LAN WiFi 6 PCI-E NIC
+   Physical Address. . . . . . . . . : 38-8D-3D-40-D3-CE
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : 38-8D-3D-40-D3-CF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+C:\Users\Snehith>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\Snehith> ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\Snehith>ping 8.8.8.8ping 8.8.8.8
+Ping request could not find host 8.8.8.8ping. Please check the name and try again.
+
+C:\Users\Snehith>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:101f::8b
+          2404:6800:4000:101f::64
+          2404:6800:4000:101f::66
+          2404:6800:4000:101f::71
+          192.178.174.100
+          192.178.174.139
+          192.178.174.101
+          192.178.174.138
+          192.178.174.102
+          192.178.174.113
+
+
+C:\Users\Snehith>tracert google.com
+
+Tracing route to google.com [192.178.174.102]
+over a maximum of 30 hops:
+
+  1    <1 ms    <1 ms    <1 ms  172.19.0.1
+  2     2 ms     1 ms     1 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3     1 ms     1 ms     1 ms  198.18.54.12
+  4     1 ms     1 ms     1 ms  10.127.45.34
+  5     *        *        *     Request timed out.
+  6     *       13 ms    14 ms  198.18.5.247
+  7  1346 ms   941 ms   324 ms  198.19.76.6
+  8    14 ms    13 ms    14 ms  142.250.174.44
+  9    17 ms    17 ms    17 ms  lcbomo-in-f102.1e100.net [192.178.174.102]
+
+Trace complete.
+
+C:\Users\Snehith>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+24-FB-E3-BD-64-4F   \Device\Tcpip_{0E7BBDEF-FB06-40BD-8AEB-26B3F762B563}
+38-8D-3D-40-D3-CE   Media disconnected
+38-8D-3D-40-D3-CF   Media disconnected
